@@ -1,0 +1,1 @@
+const connectionString = 'mongodb+srv://varunpatil2502:<db_password>@nodeexpressprojects.o3utw0f.mongodb.net/?appName=NodeExpressProjects'
